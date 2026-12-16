@@ -14,7 +14,7 @@
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-16T01:50:11.761Z_
+_Generated: 2026-12-16T16:38:16.053Z_
 
 ### Sales Support / Back Office — Oradea
 
