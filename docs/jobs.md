@@ -10,11 +10,11 @@
 | Location | JUD. BIHOR, MUN. ORADEA, STR. ONEŞTILOR, NR.29, AP. SPAȚIU COMERCIAL 2-6, SC.A, ET.PARTER |
 | Website | [https://www.gaminvest.ro](https://www.gaminvest.ro) |
 | Careers | [https://gaminvest.ro/ro/cariere](https://gaminvest.ro/ro/cariere) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-30T13:33:03.324Z_
+_Generated: 2026-12-31T13:48:17.226Z_
 
 ### Sales Support / Back Office — Oradea
 
